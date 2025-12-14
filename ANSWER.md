@@ -257,6 +257,8 @@ NIM: 13522097
   Flag 17 muncul sebagai berikut
   ![flag17](images/flag17.png)
 
+### Youtube Link
+https://youtu.be/rU3o8nfiJfg
 
 
 
